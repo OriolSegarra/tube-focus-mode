@@ -358,3 +358,25 @@ To keep the copycat protection, the name fallback only applies to collabs or vid
 **Why it matters for the video:** A real-world AI habit worth showing: model updates are like dependency updates. "Latest" feels convenient until your app's behaviour changes overnight and you can't tell why. Pin the version, upgrade on purpose, and re-check your numbers after.
 
 ---
+
+## 2026-12-18 — Getting ready for the Chrome Web Store
+
+**Decision:** Packaged the extension for the Chrome Web Store: a fresh build zipped for upload, four 1280×800 screenshots, the 440×280 promo tile plus an optional 1400×560 marquee, and every text the dashboard asks for (description, single purpose, permission justifications, data-use answers, reviewer instructions), all kept in `store/`.
+
+**Why:** Most of the work was already done earlier: Manifest V3, only two permissions (`storage` and TypeSafe's API), no remote code, the user's own API key, and a privacy policy that already names Chrome's Limited Use rules. What was left was the store's paperwork and images. The existing screenshot was 1568×713 and the store only accepts 1280×800 or 640×400, so the screenshots were rebuilt as branded slides (headline on top, real capture underneath). The popup screenshot was rendered from the real built popup with fake demo settings, so no real API key or personal channel list ends up in public.
+
+**The interesting snag:** the reviewer doesn't have a TypeSafe key, so they can't test the AI part. Extensions that can't be tested are a common reason for rejection. The fix is a test-instructions field: walk the reviewer through what works without a key (Shorts blocking, allowed channels, pins), then give them a limited, temporary key for the Jev part.
+
+**Why it matters for the video:** "Shipping" isn't the code. It's a privacy form, a permission-by-permission justification, image sizes, and convincing a stranger to test your AI feature without your credentials. Good screenshot moment: the before/after of the store screenshot (raw 1568×713 capture → branded 1280×800 slide), and later the live listing.
+
+---
+
+## 2026-12-18 — Submitted for review (after one bounce)
+
+**Decision:** Submitted Tube Focus Mode with Jev to the Chrome Web Store (item ID `hkhdlafomjkclgilnipjjnhljmfpflkj`). Status: pending review.
+
+**The bounce:** the first upload was rejected on the spot: the manifest's short description was 160 characters and the store allows 132. That short line is the one shown in search results, separate from the long store description. Cut it to 127 characters, rebuilt, re-zipped, and it went through.
+
+**Why it matters for the video:** A nice, honest "first try failed" beat that takes ten seconds to show: the error message, the trimmed sentence, the "submitted for review" dialog. Screenshot captured: the "Your extension was submitted for review" dialog (CleanShot, 18 Dec 18:31).
+
+---

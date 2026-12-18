@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Tube Focus Mode with Jev",
-  "description": "Filters YouTube down to what you're focusing on: hides Shorts and the feed, and lets through pinned videos, allowed channels and on-topic videos checked by Jev.",
+  "description": "Hides Shorts and filters YouTube to your focus: pinned videos, allowed channels and on-topic videos checked by Jev get through.",
   "version": "0.2.0",
   "icons": {
     "16": "public/icons/icon16.png",

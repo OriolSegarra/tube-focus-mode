@@ -7,3 +7,9 @@ dist-ssr
 .env.local
 *.tsbuildinfo
 .env*
+
+# video content material (private, not part of the extension)
+video/
+
+# chrome web store upload package (rebuild with npm run build)
+store/*.zip
